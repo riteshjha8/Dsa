@@ -11,7 +11,7 @@ public:
                 high--;
                 continue;
             }
-            // array sorted
+            
             
             //left half sorted 
             if(nums[low]<=nums[mid]){
