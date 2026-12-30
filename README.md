@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0002-add-two-numbers](https://github.com/riteshjha8/Dsa/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/riteshjha8/Dsa/tree/master/0021-merge-two-sorted-lists) |
+| [0146-lru-cache](https://github.com/riteshjha8/Dsa/tree/master/0146-lru-cache) |
 ## Hash Table
 |  |
 | ------- |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0013-roman-to-integer](https://github.com/riteshjha8/Dsa/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/riteshjha8/Dsa/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/riteshjha8/Dsa/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/riteshjha8/Dsa/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/riteshjha8/Dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/riteshjha8/Dsa/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/riteshjha8/Dsa/tree/master/0268-missing-number) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/riteshjha8/Dsa/tree/master/0146-lru-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/riteshjha8/Dsa/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -397,4 +400,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/riteshjha8/Dsa/tree/master/0014-longest-common-prefix) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/riteshjha8/Dsa/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
